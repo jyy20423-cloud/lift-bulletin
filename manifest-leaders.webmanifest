@@ -1,0 +1,23 @@
+{
+ "name": "LIFT Leaders",
+ "short_name": "LIFT 리더",
+ "lang": "ko",
+ "start_url": "./leaders/",
+ "scope": "./",
+ "display": "standalone",
+ "background_color": "#141413",
+ "theme_color": "#1F3A5F",
+ "icons": [
+  {
+   "src": "icons/leaders-192.png",
+   "sizes": "192x192",
+   "type": "image/png"
+  },
+  {
+   "src": "icons/leaders-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "any maskable"
+  }
+ ]
+}

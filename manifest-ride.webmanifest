@@ -1,0 +1,23 @@
+{
+ "name": "LIFT 라이드 신청",
+ "short_name": "라이드 신청",
+ "lang": "ko",
+ "start_url": "./ride/",
+ "scope": "./",
+ "display": "standalone",
+ "background_color": "#141413",
+ "theme_color": "#D2540F",
+ "icons": [
+  {
+   "src": "icons/ride-192.png",
+   "sizes": "192x192",
+   "type": "image/png"
+  },
+  {
+   "src": "icons/ride-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "any maskable"
+  }
+ ]
+}

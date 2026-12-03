@@ -1,0 +1,14 @@
+/* Apps Script 화면을 이 페이지 안에 띄워서 주소창에 script.google.com 주소와 경고 띠가 보이지 않게 함 */
+html,body{margin:0;height:100%;background:#141413;overflow:hidden}
+#app{position:fixed;inset:0;width:100%;height:100%;border:0;display:block;background:#141413;opacity:0;transition:opacity .35s ease}
+#app.on{opacity:1}
+#splash{position:fixed;inset:0;z-index:2;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:28px;padding:24px;text-align:center;
+  background:radial-gradient(900px 520px at 80% -10%,rgba(196,165,106,.22),transparent 60%),#141413;transition:opacity .45s ease;
+  font-family:'Pretendard Variable',Pretendard,-apple-system,BlinkMacSystemFont,'Apple SD Gothic Neo','Noto Sans KR',sans-serif;
+  color:#9a978f;-webkit-font-smoothing:antialiased;word-break:keep-all}
+#splash.off{opacity:0;pointer-events:none}
+#splash img{width:min(230px,50vw);height:auto}
+.bar{width:120px;height:3px;border-radius:3px;background:rgba(255,255,255,.08);overflow:hidden;position:relative}
+.bar:after{content:'';position:absolute;inset:0;width:40%;background:linear-gradient(90deg,transparent,#c4a56a,transparent);animation:mv 1.2s ease-in-out infinite}
+@keyframes mv{0%{transform:translateX(-100%)}100%{transform:translateX(250%)}}
+.msg{font-size:14px;line-height:1.6;max-width:340px;min-height:22px}
